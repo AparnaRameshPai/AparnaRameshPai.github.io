@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
-  <title>Project · Thesis </title>
+  <title>Project · Master's Thesis</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Syne:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -97,6 +97,13 @@
     figcaption{font-size:0.78rem;color:var(--text3);margin-top:0.75rem;line-height:1.6}
     figcaption strong{color:var(--text2)}
 
+    /* KEY NUMBERS */
+    .kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin:2rem 0 2.5rem}
+    .kpi{background:var(--card);padding:1.4rem 1.25rem}
+    .kpi-value{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:400;color:var(--pink2);line-height:1.1;margin-bottom:0.35rem}
+    .kpi-label{font-size:0.72rem;color:var(--text2);line-height:1.5}
+    .takeaway{background:var(--bg3);border:1px solid var(--border2);border-left:3px solid var(--pink);border-radius:2px;padding:1.5rem 2rem;margin-top:2rem;font-size:0.92rem;color:var(--text);line-height:1.8}
+    .fig-stack{display:flex;flex-direction:column;gap:2.5rem;margin-top:2.5rem}
     .divider{height:1px;background:var(--border);margin:4rem 0}
     .next-project{padding:3rem 4rem;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
     .next-label{font-size:0.65rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--text3);margin-bottom:0.4rem}
@@ -115,6 +122,7 @@
       .pdf-banner{padding:1.25rem 1.5rem}
       .project-content{padding:3rem 1.5rem}
       .findings-grid{grid-template-columns:1fr}
+      .kpi-grid{grid-template-columns:1fr 1fr}
       .next-project{padding:2rem 1.5rem}
       footer{flex-direction:column;gap:0.5rem;text-align:center}
     }
@@ -130,28 +138,28 @@
 <!-- HERO -->
 <div class="project-hero">
   <div class="hero-glow"></div>
-  <p class="project-cat">Master's Thesis · Stockholm University · 2025–2026</p>
-  <h1>Flexibility of Nuclear Plants in the Nordic Electricity Market</h1>
+  <p class="project-cat">Master's Thesis · Stockholm University · 2026</p>
+  <h1>Flexibility of Nuclear Plants in the Swedish Electricity Market</h1>
   <div class="project-meta">
     <div class="meta-item">
-      <div class="meta-label">Institution</div>
-      <div class="meta-value">Stockholm University, Sweden</div>
+      <div class="meta-label">Authors</div>
+      <div class="meta-value">Aparna Ramesh Pai &amp; Chaitra Satheesh</div>
     </div>
     <div class="meta-item">
-      <div class="meta-label">Programme</div>
-      <div class="meta-value">MSc Data Science, Statistics & Decision Analysis</div>
+      <div class="meta-label">Supervisor</div>
+      <div class="meta-value">Afzal S. Siddiqui</div>
     </div>
     <div class="meta-item">
-      <div class="meta-label">Expected completion</div>
-      <div class="meta-value">June 2026</div>
+      <div class="meta-label">Department</div>
+      <div class="meta-value">Computer and Systems Sciences (DSV), Stockholm University</div>
     </div>
     <div class="meta-item">
       <div class="meta-label">Status</div>
-      <div class="meta-value"><span class="status-badge"><span class="status-dot"></span>In progress</span></div>
+      <div class="meta-value"><span class="status-badge">Completed · 6 Nov 2026</span></div>
     </div>
   </div>
   <div class="project-actions">
-    <a href="Draft_Thesis.pdf" target="_blank" class="btn-primary">📄 View Draft PDF ↗</a>
+    <a href="Thesis_Final.pdf" target="_blank" class="btn-primary">📄 Read the thesis ↗</a>
     <a href="index.html#contact" class="btn-ghost">Get in touch</a>
   </div>
 </div>
@@ -161,11 +169,11 @@
   <div class="pdf-banner-left">
     <div class="pdf-icon">📄</div>
     <div>
-      <div class="pdf-title">Draft_Thesis.pdf</div>
-      <div class="pdf-subtitle">Current working draft — updated as research progresses</div>
+      <div class="pdf-title">Flexibility of Nuclear Plants in the Swedish Electricity Market</div>
+      <div class="pdf-subtitle">Final thesis · MSc Data Science, Statistics and Decision Analysis · Autumn term 2026</div>
     </div>
   </div>
-  <a href="Draft_Thesis.pdf" target="_blank" class="btn-ghost">Open PDF ↗</a>
+  <a href="Thesis_Final.pdf" target="_blank" class="btn-ghost">Open PDF ↗</a>
 </div>
 
 <div class="project-content">
@@ -175,12 +183,12 @@
     <p class="block-label">Overview</p>
     <h2 class="block-title">What this research is about</h2>
     <div class="body-text">
-      <p>An equilibrium model of the Nordic power sector is adapted to model nuclear plants' flexibility as a resource stock to be deployed over the year. The study investigates how treating nuclear fuel cycles as a dispatchable resource — rather than a fixed baseload — changes our understanding of nuclear power's role in a grid with high renewable energy penetration.</p>
-      <p>The Nordic electricity market is a compelling context for this question: it combines hydro-dominated generation, significant wind expansion, and a mix of nuclear capacities across Sweden and Finland, creating unique dynamics around flexibility and pricing.</p>
+      <p>In 2018, hydropower and nuclear power supplied about 39% and 42% of Sweden's electricity. As wind and solar expand, nuclear plants could help balance the system. Yet equilibrium models usually treat them as generic thermal units limited only by how fast they can ramp, even though a reactor's real flexibility depends on its fuel cycle, which behaves much like a hydro reservoir.</p>
+      <p>This thesis, written jointly with Chaitra Satheesh, builds a model that represents nuclear fuel as exactly that: a finite stock to be spent over the year. It then asks what changes compared with the conventional ramp-rate view.</p>
     </div>
     <div class="rq-box">
       <div class="rq-label">Primary research question</div>
-      <div class="rq-text">"How can modelling of nuclear fuel cycles as a resource stock deployed over the year impact the assessment of nuclear-power-plant flexibility and the overall equilibrium of the Nordic electricity market under high VRE penetration?"</div>
+      <div class="rq-text">"How does modeling nuclear fuel cycles as a resource stock, rather than using ramp rates, affect the assessment of nuclear flexibility and the overall equilibrium of the Swedish electricity market under high-VRE penetration?"</div>
     </div>
   </div>
 
@@ -189,11 +197,12 @@
   <!-- METHODOLOGY -->
   <div class="content-block reveal">
     <p class="block-label">Methodology</p>
-    <h2 class="block-title">Approach & methods</h2>
+    <h2 class="block-title">Approach &amp; methods</h2>
     <div class="body-text">
-      <p>This thesis develops a deterministic partial-equilibrium model of the Swedish power system to investigate how modelling nuclear fuel cycles as a depletable resource stock — analogous to a hydropower reservoir — affects assessments of nuclear flexibility under high variable renewable energy (VRE) penetration.</p>
-      <p>The model covers Sweden's four bidding zones at hourly resolution across a full year, formulated as a quadratic programme maximising social welfare under perfect competition and implemented in GAMS using the CPLEX solver. Two model variants are compared across 2030, 2040, and 2050 VRE scenarios: a conventional ramp-rate-only representation and a novel fuel-cycle formulation incorporating both a finite fuel-energy stock constraint and a cycling-operations budget.</p>
-      <p>The shadow prices on these constraints are interpreted as the fuel value and flexibility value respectively — direct analogues to the water value in hydropower scheduling — providing a new lens for quantifying the economic cost of nuclear flexibility in hydro-dominated systems.</p>
+      <p>We developed a deterministic partial-equilibrium model of Sweden's four bidding zones (SE1–SE4) at hourly resolution over a full year (8,760 hours, base year 2018), including about 16.5 GW of hydro capacity. It is formulated as a quadratic program that maximises social welfare under perfect competition, written in GAMS and solved with Gurobi, within a Design-Science Research framework.</p>
+      <p>Two representations of nuclear power are compared at five levels of variable renewable energy (VRE), from 2018 to 2030 conditions:</p>
+      <p><strong style="color:var(--text)">Model R</strong> uses the conventional ramp-rate limit (10% of available capacity per hour). <strong style="color:var(--text)">Model F</strong> replaces it with a fuel-energy stock and a budget for cycling operations. The shadow prices on these constraints are read as a <em>fuel value</em> and a <em>flexibility value</em>, the nuclear counterparts of the water value used in hydropower scheduling.</p>
+      <p>Python tooling (pandas, NumPy, Matplotlib) extracted and visualised results across many scenario runs, and every reported number was checked directly against the model's output files.</p>
     </div>
   </div>
 
@@ -202,71 +211,81 @@
   <!-- FINDINGS -->
   <div class="content-block reveal">
     <p class="block-label">Findings</p>
-    <h2 class="block-title">Results & insights</h2>
+    <h2 class="block-title">Results &amp; insights</h2>
 
-    <div class="wip-badge">
-      <span class="wip-dot"></span>
-      <span class="wip-text">Work in progress — results are preliminary and subject to change</span>
-    </div>
-
-    <div class="body-text" style="margin-bottom:2rem;">
-      <p>The analysis compares three model calibrations — Model R (ramp-rate only), Model F Old, and Model F New (fuel-cycle constrained) — across nuclear generation, zonal prices, and fuel scarcity premiums. Three early findings stand out from the baseline calibration.</p>
+    <div class="kpi-grid">
+      <div class="kpi"><div class="kpi-value">€62–66M</div><div class="kpi-label">welfare cost of an 8 TWh fuel cut</div></div>
+      <div class="kpi"><div class="kpi-value">≤ €0.34M</div><div class="kpi-label">value of removing the ramp-rate limit</div></div>
+      <div class="kpi"><div class="kpi-value">€35 → €54</div><div class="kpi-label">average SE3 price per MWh under the cut</div></div>
+      <div class="kpi"><div class="kpi-value">6.4–7.2×</div><div class="kpi-label">total CO₂ emissions under the cut</div></div>
     </div>
 
     <div class="findings-grid">
       <div class="finding-card">
-        <div class="finding-label">Finding 1 — Nuclear overestimation</div>
-        <div class="finding-text">Model R over-generates at 68.1 TWh, exceeding the 2018 observed value of 63 TWh. Imposing a fuel budget in Model F New brings output exactly to 63 TWh, suggesting ramp-rate-only models systematically overestimate nuclear generation.</div>
+        <div class="finding-label">1 — With ample fuel, little changes</div>
+        <div class="finding-text">The two models give nearly identical equilibria: annual nuclear generation differs by less than 0.12% and the objective by less than 0.001%. Model F's dispatch range is wider, since without a ramp limit it can follow prices fully in the few hours where that limit would bind.</div>
       </div>
       <div class="finding-card">
-        <div class="finding-label">Finding 2 — Fuel scarcity premium</div>
-        <div class="finding-text">Model F New yields a fuel scarcity value of 1.42 EUR/MWh per TWh constrained — a cleaner estimate of the opportunity cost of burning fuel today versus saving it for higher-price periods, directly analogous to the water value in hydro scheduling.</div>
+        <div class="finding-label">2 — Fuel behaves like a reservoir</div>
+        <div class="finding-text">Under scarcity the fuel stock carries a single shadow price of about €19/MWh, drawn down steadily over the year like a water value. It raises nuclear's effective marginal cost to about €40/MWh.</div>
       </div>
       <div class="finding-card">
-        <div class="finding-label">Finding 3 — Price effects & network impact</div>
-        <div class="finding-text">The fuel constraint raises average prices by ~20% over Model R (42.90 vs 35.66 EUR/MWh). SE4 prices nearly converge with SE1–SE3 under the fuel-cycle model, hinting that nuclear constraints subtly reduce north–south congestion pressure.</div>
+        <div class="finding-label">3 — Fuel, not ramp rate, carries the weight</div>
+        <div class="finding-text">Cutting fuel by 8 TWh (about 12% of the fleet's full-capacity output) reduces welfare by €62–66 million at every VRE level, while removing the ramp-rate limit is worth at most €337,545. The ramp limit binds in only 16 to 60 hours a year.</div>
       </div>
-      <div class="finding-card pending">
-        <div class="finding-label muted">Scenario analysis</div>
-        <div class="finding-text muted">Comparative results across 2030, 2040, and 2050 VRE penetration scenarios are ongoing. Full findings will be available upon thesis completion.</div>
+      <div class="finding-card">
+        <div class="finding-label">4 — Prices, emissions and demand</div>
+        <div class="finding-text">Under the cut, the SE3 price rises by 52–56% and emissions grow 6.4–7.2 times. Lower consumption absorbs about half of the shortfall; fossil generation covers the rest. Generic cycling limits never bind, but Sweden-specific caps remove up to 66% of the gain from lifting the ramp limit. VRE curtailment is zero in every core scenario.</div>
       </div>
     </div>
 
-    <figure>
-      <img src="results-chart.png" alt="Model R vs Model F comparative analysis" />
-      <figcaption>
-        <strong>Figure 1.</strong> Full three-way comparative analysis (Model R · Model F Old · Model F New) across nuclear generation output, average zonal prices, total generation mix, fuel scarcity premium, and key calibration metrics. Model F New is calibrated to the 2018 observed nuclear output of 63 TWh. <em>Results are preliminary.</em>
-      </figcaption>
-    </figure>
+    <div class="body-text">
+      <p>The size of the fuel cut is a judgment call, so the comparison with the single ramp-rate value is not strictly like-for-like; other cut sizes are tested in the thesis appendices. The study is deterministic, covers Sweden only, and holds cross-border trade fixed.</p>
+    </div>
+
+    <div class="takeaway">In a hydro-rich system like Sweden's, fuel availability, rather than ramp rate or cycling frequency, carries the economic value of nuclear flexibility, plausibly because hydro reservoirs already flatten prices. Nuclear flexibility is best understood as conditional on the wider system, not as a fixed attribute of the technology.</div>
+
+    <div class="fig-stack">
+      <figure>
+        <img src="thesis-welfare.png" alt="Bar charts: welfare gain from removing the ramp-rate limit (thousands of euro) versus welfare loss from an 8 TWh fuel cut (millions of euro), by VRE level" />
+        <figcaption><strong>Figure 1.</strong> Change in welfare relative to Model R at each VRE level: (a) gain from removing the ramp-rate limit, in € thousand; (b) welfare reduction under the 8 TWh fuel cut, in € million. Note the difference in units.</figcaption>
+      </figure>
+      <figure>
+        <img src="thesis-price-duration.png" alt="Price duration curve for SE3 in 2018: the tight-fuel case sits around €50/MWh for most hours, the non-binding case around €32/MWh" />
+        <figcaption><strong>Figure 2.</strong> SE3 price duration curve, 2018: non-binding fuel vs. tight fuel. Scarcity lifts the price across nearly the whole year, not just in peak hours.</figcaption>
+      </figure>
+    </div>
   </div>
 
   <div class="divider"></div>
 
   <!-- TECH STACK -->
   <div class="content-block reveal">
-    <p class="block-label">Tools & methods</p>
+    <p class="block-label">Tools &amp; methods</p>
     <h2 class="block-title">Tech stack</h2>
     <div class="stack-grid">
-      <span class="stack-chip">GAMS Studio</span>
+      <span class="stack-chip">GAMS</span>
+      <span class="stack-chip">Gurobi</span>
       <span class="stack-chip">Python</span>
-      <span class="stack-chip">Excel</span>
-      <span class="stack-chip">Data Analysis</span>
-      <span class="stack-chip">Data Visualisation</span>
+      <span class="stack-chip">pandas · NumPy</span>
+      <span class="stack-chip">Matplotlib</span>
+      <span class="stack-chip">Quadratic Programming</span>
       <span class="stack-chip">Equilibrium Modelling</span>
-      <span class="stack-chip">Time Series Analysis</span>
+      <span class="stack-chip">Shadow-Price Analysis</span>
+      <span class="stack-chip">Scenario Analysis</span>
     </div>
   </div>
 
   <div class="divider"></div>
 
-  <!-- REFERENCES — single clean list, no duplicates -->
+  <!-- REFERENCES -->
   <div class="content-block reveal">
     <p class="block-label">References</p>
     <h2 class="block-title">Key sources</h2>
     <ol class="ref-list">
-      <li>Blanchard, A. & Massol, O. (2025). "The value of nuclear power plants' flexibility: A multistage stochastic dynamic programming approach." <em>European Journal of Operational Research.</em> DOI: 10.1016/j.ejor.2025.04.007</li>
+      <li>Blanchard, A. &amp; Massol, O. (2025). "The value of nuclear power plants' flexibility: A multistage stochastic dynamic programming approach." <em>European Journal of Operational Research.</em> DOI: 10.1016/j.ejor.2025.04.007</li>
       <li>Chen, Y. et al. (2020). <em>Analysis of Environmental Policy in the Power Sector: Equilibrium Methods and Bi-Level Modeling.</em> Springer. DOI: 10.1007/978-3-030-44866-0</li>
-      <li>Crampes, C. & Moreaux, M. (2001). "Water resource and power generation." <em>International Journal of Industrial Organization,</em> 19(6), 975–997. DOI: 10.1016/S0167-7187(99)00052-1</li>
+      <li>Crampes, C. &amp; Moreaux, M. (2001). "Water resource and power generation." <em>International Journal of Industrial Organization,</em> 19(6), 975–997. DOI: 10.1016/S0167-7187(99)00052-1</li>
       <li>Jenkins, J. D. et al. (2018). "The benefits of nuclear flexibility in power system operations with renewable energy." <em>Applied Energy,</em> 222, 872–884. DOI: 10.1016/j.apenergy.2018.03.002</li>
       <li>IAEA (2018). <em>Non-baseload Operation in Nuclear Power Plants: Load Following and Frequency Control Modes of Flexible Operation.</em> IAEA Nuclear Energy Series NP-T-3.23. Vienna: IAEA.</li>
     </ol>
@@ -277,9 +296,9 @@
 <div class="next-project">
   <div>
     <div class="next-label">Next project</div>
-    <div class="next-title">Finchurn: End-to-End Pipeline →</div>
+    <div class="next-title">WattWitness: AI Agent for Energy-Savings Claims →</div>
   </div>
-  <a href="project-finchurn.html" class="btn-ghost">View project →</a>
+  <a href="project-wattwitness.html" class="btn-ghost">View project →</a>
 </div>
 
 <footer>
